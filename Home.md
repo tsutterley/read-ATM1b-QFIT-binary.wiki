@@ -62,3 +62,19 @@ pass_foot_lat|Passive Footprint Latitude (degrees)
 pass_foot_long|Passive Footprint Longitude (degrees)  
 pass_foot_synth_elev|Passive Footprint Synthesized Elevation (meters)  
 time_hhmmss|GPS Time packed (example|153320.1000 = 15h 33m 20.1s)  
+
+### `nsidc_convert_ILATM1b.py`
+
+- Alternative program to convert ATM Level-1B data from NSIDC directly into HDF5 files.  
+- Will not download the QFIT files locally.  
+
+```bash
+python nsidc_convert_ILATM1b.py --user=<username> --mode=0775  
+```
+`-Y X`, `--year=X`: years to sync separated by commas  
+`-S X`, `--subdirectory=X`: subdirectories to sync separated by commas  
+`-U X`, `--user=X`: username for NASA Earthdata Login  
+`--directory`: local working directory  
+`-M X`, `--mode=X`: Local permissions mode of the directories and files synced  
+`-V`, `--verbose`: Verbose output of files synced  
+`-C`, `--clobber`: Overwrite existing data in transfer  
