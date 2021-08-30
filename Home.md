@@ -1,4 +1,3 @@
-Describes the programs and procedures to calculate elevation change rates from Level-1B Operation IceBridge Airborne Topographic Mapper (ATM) QFIT data.  
 [Description of ATM QFIT Output Data](https://nsidc.org/sites/nsidc.org/files/files/ReadMe_qfit.txt)  
 
 Acquire IceBridge ATM icessn data:  
